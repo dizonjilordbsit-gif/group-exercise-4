@@ -2,8 +2,8 @@
 
 ### 1. Food Order Form
 
-![Food Order Form](screenshot1.png)
+![Food Order Form](J1.png)
 
 ### 2. Program Output
 
-![Program Output](screenshot2.png)
+![Program Output](J2.png)
